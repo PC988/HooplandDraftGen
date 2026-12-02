@@ -46,7 +46,7 @@ The rest are 4 and 4.5 stars. The 4.5-star slider picks how many of them are 4.5
 
 ## Players
 
-- **Positions:** an equal split across the five main positions, PG, SG, SF, PF and C (12 each in a 60-player class). The in-between Hoopland positions (G, GF, F, FC) are never used. Height follows position.
+- **Positions:** an equal split across the 9 Hoopland positions, PG, G, SG, GF, SF, F, PF, FC and C (6 or 7 each in a 60-player class). Height follows position.
 - **Archetypes:** 26, each limited to the positions it really plays (8 to 16 eligible per position). Picked by rarity among the ones that fit the slot's position.
   - Common: 3-and-D, Post Scorer, Rim Protector, Slasher, Shot Creator, Glass Cleaner, Spot-Up Shooter.
   - Rare: 3-Level Scorer, 2-Way Wing, Playmaker, Ball Hawk, Crafty Guard, Athletic Finisher, High Flyer, Mid-Range Specialist, Perimeter Defender, Inside-Out Scorer, Interior Defender, Stretch Forward, Point Forward, Rim Runner, Defensive Specialist, Point Center.

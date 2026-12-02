@@ -281,8 +281,6 @@
   }
   function bucket(pos) { return pos <= 2 ? "G" : (pos <= 5 ? "F" : "C"); }
   function ovrOf(vals) { return 16 + vals.reduce(function (a, b) { return a + b; }, 0) / 2; }
-  // Classes use only the five main positions: PG 0, SG 2, SF 4, PF 6, C 8 (no G, GF, F or FC).
-  var MAIN_POS = [0, 2, 4, 6, 8];
   function fits(a, pos) { return ARCH[a][0] <= pos && pos <= ARCH[a][1]; }
 
   // Split `total` points over slots in [lo, hi[i]], proportional to weights after a random roll of +/-`jit`.
@@ -498,11 +496,11 @@
   function expectedArch(N) {
     var out = {};
     Object.keys(ARCH).forEach(function (a) { out[a] = 0; });
-    MAIN_POS.forEach(function (pos) {
+    for (var pos = 0; pos <= 8; pos++) {
       var elig = Object.keys(ARCH).filter(function (a) { return fits(a, pos); });
       var tw = elig.reduce(function (t, a) { return t + ARCH[a][8]; }, 0);
-      elig.forEach(function (a) { out[a] += (N / MAIN_POS.length) * ARCH[a][8] / tw; });
-    });
+      elig.forEach(function (a) { out[a] += (N / 9) * ARCH[a][8] / tw; });
+    }
     return out;
   }
   function totalOf(counts) { return POTS.reduce(function (a, p) { return a + (counts[p] || 0); }, 0); }
@@ -517,7 +515,7 @@
 
   function checkOpts(opts) {
     var N = totalOf(opts.counts), errs = [];
-    if (N < MAIN_POS.length) errs.push("A class needs at least " + MAIN_POS.length + " players (one per position).");
+    if (N < 9) errs.push("A class needs at least 9 players (one per position).");
     if (N > MAX_SIZE && !opts.slots) errs.push("A class can have at most " + MAX_SIZE + " players.");
     var mins = 0;
     Object.keys(opts.archMin || {}).forEach(function (a) { mins += opts.archMin[a] || 0; });
@@ -552,7 +550,7 @@
         var donors = free.filter(function (s) { return s !== slot && fits(req.arch, s.pos); });
         if (donors.length) { var d = rng.choice(donors), t = d.pos; d.pos = slot.pos; slot.pos = t; }
         else {
-          slot.pos = rng.choice(MAIN_POS.filter(function (p) { return fits(req.arch, p); }));
+          slot.pos = rng.randint(ARCH[req.arch][0], ARCH[req.arch][1]);
           state.posBroken = true;
           state.notes.push(label + ": not enough " + req.arch + " positions left, so the position split is no longer even.");
         }
@@ -576,8 +574,8 @@
       var pots = [];
       POTS.forEach(function (p) { for (var k = 0; k < (counts[p] || 0); k++) pots.push(p); });
       var positions = [];
-      MAIN_POS.forEach(function (p) { for (var k = 0; k < Math.floor(N / MAIN_POS.length); k++) positions.push(p); });
-      positions = positions.concat(rng.sample(MAIN_POS, N - positions.length));
+      for (var p = 0; p < 9; p++) for (var k = 0; k < Math.floor(N / 9); k++) positions.push(p);
+      positions = positions.concat(rng.sample(range(0, 8), N - positions.length));
       rng.shuffle(positions);
       slots = pots.map(function (pt, i) { return { pot: pt, pos: positions[i], arch: null, custom: null, locked: false, idx: i }; });
     }
@@ -776,7 +774,6 @@
       if (!m.custom && ALLOWED_NUMS.indexOf(p.num) < 0) bad(p, "jersey number");
       if (!(p.num >= 0 && p.num <= 100)) bad(p, "jersey out of range");
       if (!fits(m.arcs[0], p.pos)) bad(p, "archetype does not play this position");
-      if (!opts.slots && MAIN_POS.indexOf(p.pos) < 0) bad(p, "not one of the five main positions");
       posCount[p.pos]++;
       Object.keys(p.tendencies).forEach(function (k) {
         var v = p.tendencies[k]; if (v < -5 || v > 5) bad(p, "tendency " + k);
@@ -787,8 +784,7 @@
     });
     if (wearers !== res.nWear) errs.push(wearers + " players wear gear, expected " + res.nWear);
     if (tops !== Math.min(3, N)) errs.push("top-3 count " + tops);
-    var mainCount = MAIN_POS.map(function (q) { return posCount[q]; }), np = MAIN_POS.length;
-    if (!res.posBroken && (Math.min.apply(null, mainCount) < Math.floor(N / np) || Math.max.apply(null, mainCount) > Math.ceil(N / np)))
+    if (!res.posBroken && (Math.min.apply(null, posCount) < Math.floor(N / 9) || Math.max.apply(null, posCount) > Math.ceil(N / 9)))
       errs.push("position split uneven " + posCount);
     return errs;
   }
