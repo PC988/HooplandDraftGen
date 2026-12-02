@@ -96,13 +96,13 @@
     "3-and-D": [2, 5, "TPT STL", "DRE FTS LAY", "DRB PAS INS", "threePoint stealOffBall", "cross spin post", { STM: 2 }, 12],
     "Post Scorer": [5, 8, "INS LAY MID", "ORE DRE FTS", "TPT DRB STL", "post hook fades", "threePoint cross", { STR: 2 }, 12],
     "Rim Protector": [6, 8, "BLK DRE", "INS ORE DNK", "TPT MID DRB PAS", "block defReb takeCharge", "threePoint fades", { STR: 3 }, 12],
-    "Slasher": [1, 4, "LAY DNK DRB", "MID STL FTS", "TPT INS BLK", "dunk floater cross spin", "threePoint fades", { SPD: 2 }, 12],
+    "Slasher": [0, 4, "LAY DNK DRB", "MID STL FTS", "TPT INS BLK", "dunk floater cross spin", "threePoint fades", { SPD: 2 }, 12],
     "Shot Creator": [0, 4, "MID DRB TPT", "FTS LAY", "INS ORE BLK", "step fades cross pumpFake", "pass post", { SPD: 1 }, 12],
-    "Point Forward": [3, 5, "PAS DRB LAY", "MID DRE TPT", "BLK ORE", "pass cross runPlay", "post hook", { SPD: 1 }, 6],
-    "Playmaker": [0, 2, "PAS DRB", "LAY MID FTS STL", "INS ORE BLK DNK", "pass lob cross runPlay", "post dunk", { SPD: 2 }, 6],
+    "Point Forward": [3, 6, "PAS DRB LAY", "MID DRE TPT", "BLK ORE", "pass cross runPlay", "post hook", { SPD: 1 }, 6],
+    "Playmaker": [0, 3, "PAS DRB", "LAY MID FTS STL", "INS ORE BLK DNK", "pass lob cross runPlay", "post dunk", { SPD: 2 }, 9],
     "Rim Runner": [6, 8, "DNK ORE", "BLK DRE LAY", "TPT MID DRB FTS", "dunk offReb", "threePoint fades step", { SPD: 1 }, 6],
-    "Glass Cleaner": [5, 8, "ORE DRE", "INS BLK DNK", "TPT MID DRB PAS", "offReb defReb", "threePoint fades step", { STR: 3 }, 6],
-    "Defensive Specialist": [1, 5, "STL BLK DRE", "LAY PAS", "TPT MID DRB", "stealOnBall stealOffBall takeCharge", "threePoint step fades", { SPD: 1 }, 6],
+    "Glass Cleaner": [4, 8, "ORE DRE", "INS BLK DNK", "TPT MID DRB PAS", "offReb defReb", "threePoint fades step", { STR: 3 }, 12],
+    "Defensive Specialist": [2, 7, "STL BLK DRE", "LAY PAS", "TPT MID DRB", "stealOnBall stealOffBall takeCharge", "threePoint step fades", { SPD: 1 }, 6],
     "Sharpshooter": [0, 4, "TPT FTS MID", "DRB PAS", "INS DNK ORE BLK", "threePoint step pumpFake", "dunk post", { STM: 2 }, 5],
     "Stretch Big": [5, 8, "TPT INS DRE", "MID FTS BLK", "DRB STL", "threePoint pumpFake defReb", "dunk cross", { SPD: 1 }, 5],
     // Added from an NBA save's own arc strings. Position ranges and core/support/weak
@@ -110,58 +110,52 @@
     // those arcs, not guessed. "3-Level Threat" was the single most common arc in
     // that save (32 players) and had no equivalent here.
     "3-Level Scorer": [1, 5, "LAY MID TPT", "FTS DNK DRB", "ORE BLK PAS", "twoPoint threePoint step", "post offReb", { STM: 2 }, 10],
-    "High Flyer": [1, 7, "DNK LAY", "FTS DRB TPT", "PAS ORE STL", "dunk lob floater", "post hook", { SPD: 2 }, 8],
-    "Mid-Range Specialist": [0, 6, "MID DRB", "LAY FTS TPT", "ORE BLK DRE", "twoPoint fades pumpFake step", "post offReb", { STM: 1 }, 8],
-    "Ball Hawk": [0, 3, "STL DRB", "TPT FTS LAY", "INS ORE BLK", "stealOnBall stealOffBall cross", "post hook offReb", { SPD: 3 }, 7],
-    "Spot-Up Shooter": [2, 8, "TPT FTS", "MID LAY", "ORE BLK PAS INS", "threePoint pumpFake fades", "post cross lob", { STM: 2 }, 6],
-    "All Around": [0, 8, "LAY DRB TPT", "MID FTS DNK PAS DRE STL", "ORE BLK", "twoPoint pass runPlay", "post offReb", {}, 5],
+    "High Flyer": [1, 4, "DNK LAY", "FTS DRB TPT", "PAS ORE STL", "dunk lob floater", "post hook", { SPD: 2 }, 8],
+    "Mid-Range Specialist": [0, 5, "MID DRB", "LAY FTS TPT", "ORE BLK DRE", "twoPoint fades pumpFake step", "post offReb", { STM: 1 }, 8],
+    "Ball Hawk": [0, 3, "STL DRB", "TPT FTS LAY", "INS ORE BLK", "stealOnBall stealOffBall cross", "post hook offReb", { SPD: 3 }, 9],
+    "Spot-Up Shooter": [1, 6, "TPT FTS", "MID LAY", "ORE BLK PAS INS", "threePoint pumpFake fades", "post cross lob", { STM: 2 }, 12],
+    "All Around": [0, 6, "LAY DRB TPT", "MID FTS DNK PAS DRE STL", "ORE BLK", "twoPoint pass runPlay", "post offReb", {}, 5],
     // Second pass from the same NBA save. These carry the adjectives that most of the
     // save's own arc names are built from: 2-Way (62 names), Crafty (24), Athletic (15),
     // 3PT (13), Inside-Out (12), Rebounding (12), Stretch, Perimeter, Interior, Diming, Pesky.
     "2-Way Wing": [2, 5, "STL DRE TPT", "LAY MID FTS", "ORE INS BLK", "stealOnBall defReb threePoint", "post hook", { STM: 2 }, 10],
     "Crafty Guard": [0, 2, "DRB LAY", "MID PAS FTS", "ORE BLK INS", "cross spin step floater", "post offReb", { SPD: 2 }, 9],
-    "Combo Guard": [0, 2, "MID TPT DRB", "LAY FTS PAS", "ORE BLK INS", "twoPoint threePoint cross", "post offReb", { SPD: 1 }, 8],
-    "Athletic Finisher": [1, 6, "DNK LAY", "ORE DRE FTS", "TPT PAS", "dunk lob floater", "threePoint post", { SPD: 2 }, 9],
-    "3PT Threat": [1, 6, "TPT FTS", "MID LAY", "INS ORE BLK", "threePoint pumpFake step", "post hook", { STM: 2 }, 9],
+    "Athletic Finisher": [5, 8, "DNK LAY", "ORE DRE FTS", "TPT PAS", "dunk lob offReb", "threePoint post", { STR: 1, SPD: 1 }, 9],
     "Perimeter Defender": [1, 4, "STL DRE", "TPT LAY FTS", "INS ORE BLK", "stealOnBall stealOffBall takeCharge", "post hook", { SPD: 2 }, 8],
     "Inside-Out Scorer": [4, 8, "INS TPT", "MID LAY DRE", "PAS STL DRB", "post threePoint fades", "cross lob", { STR: 2 }, 7],
-    "Interior Defender": [6, 8, "BLK DRE INS", "ORE DNK", "TPT DRB PAS", "block defReb takeCharge", "threePoint cross", { STR: 3 }, 7],
+    "Interior Defender": [6, 8, "BLK DRE INS", "ORE DNK", "TPT DRB PAS", "block post hook takeCharge", "threePoint cross", { STR: 3 }, 7],
     "Stretch Forward": [4, 6, "TPT MID", "LAY FTS DRE", "ORE BLK INS", "threePoint fades pumpFake", "post offReb", { STM: 1 }, 7],
-    "Rebounder": [4, 8, "ORE DRE", "INS DNK BLK", "TPT DRB PAS", "offReb defReb", "threePoint step", { STR: 3 }, 6],
-    "Dimer": [0, 3, "PAS", "DRB LAY MID", "ORE BLK INS", "pass lob runPlay", "post dunk", { SPD: 1 }, 6],
-    "Pesky Defender": [0, 3, "STL", "DRB LAY DRE", "INS ORE BLK", "stealOnBall stealOffBall", "post hook", { SPD: 3 }, 5]
+    // High-post hub: posts up, rebounds and passes, but does not protect the rim or play above it.
+    // Added because no archetype at 6-8 had passing above neutral.
+    "Point Center": [6, 8, "PAS INS", "DRE MID LAY", "DNK BLK STL", "pass post hook runPlay", "dunk threePoint", { STR: 2 }, 6]
   };
   var HYBRID_PARTNERS = {
     "3-and-D": ["Point Forward", "Slasher", "Athletic Finisher", "High Flyer", "Mid-Range Specialist", "Post Scorer"],
-    "Post Scorer": ["2-Way Wing", "Defensive Specialist", "Glass Cleaner", "Rebounder", "Spot-Up Shooter", "Rim Protector"],
-    "Rim Protector": ["Interior Defender", "All Around", "Post Scorer", "Inside-Out Scorer", "Rim Runner", "Spot-Up Shooter", "High Flyer"],
-    "Slasher": ["Crafty Guard", "Athletic Finisher", "Defensive Specialist", "Sharpshooter", "2-Way Wing", "3PT Threat", "Perimeter Defender", "3-and-D"],
+    "Post Scorer": ["2-Way Wing", "Defensive Specialist", "Glass Cleaner", "Spot-Up Shooter", "Rim Protector"],
+    "Rim Protector": ["Interior Defender", "All Around", "Post Scorer", "Inside-Out Scorer", "Rim Runner", "Spot-Up Shooter", "High Flyer", "Point Center"],
+    "Slasher": ["Crafty Guard", "Athletic Finisher", "Defensive Specialist", "Sharpshooter", "2-Way Wing", "Spot-Up Shooter", "Perimeter Defender", "3-and-D"],
     "Shot Creator": ["Crafty Guard", "Defensive Specialist", "Athletic Finisher", "High Flyer", "Perimeter Defender", "Slasher", "2-Way Wing"],
-    "Point Forward": ["2-Way Wing", "Defensive Specialist", "Sharpshooter", "Stretch Big", "3-and-D", "3PT Threat"],
-    "Playmaker": ["Crafty Guard", "Sharpshooter", "3-Level Scorer", "Defensive Specialist", "2-Way Wing", "3PT Threat", "Athletic Finisher"],
+    "Point Forward": ["2-Way Wing", "Defensive Specialist", "Sharpshooter", "Stretch Big", "3-and-D", "Spot-Up Shooter"],
+    "Playmaker": ["Crafty Guard", "Sharpshooter", "3-Level Scorer", "Defensive Specialist", "2-Way Wing", "Spot-Up Shooter", "Athletic Finisher"],
     "Rim Runner": ["All Around", "Interior Defender", "Post Scorer", "Stretch Big", "Inside-Out Scorer", "Rim Protector"],
-    "Glass Cleaner": ["All Around", "Post Scorer", "3-Level Scorer", "Inside-Out Scorer", "Point Forward", "Spot-Up Shooter"],
+    "Glass Cleaner": ["All Around", "Post Scorer", "3-Level Scorer", "Inside-Out Scorer", "Point Forward", "Spot-Up Shooter", "Point Center"],
     "Defensive Specialist": ["3-Level Scorer", "All Around", "Sharpshooter", "Shot Creator", "Slasher", "Point Forward"],
     "Sharpshooter": ["Crafty Guard", "Defensive Specialist", "Slasher", "Point Forward", "Athletic Finisher", "Ball Hawk", "High Flyer"],
-    "Stretch Big": ["Inside-Out Scorer", "Point Forward", "High Flyer", "Rim Runner", "All Around", "Athletic Finisher", "Mid-Range Specialist"],
-    "3-Level Scorer": ["Defensive Specialist", "Perimeter Defender", "Ball Hawk", "2-Way Wing", "Playmaker", "Rebounder"],
-    "High Flyer": ["2-Way Wing", "Defensive Specialist", "Sharpshooter", "Shot Creator", "Stretch Big", "Combo Guard"],
-    "Mid-Range Specialist": ["2-Way Wing", "Defensive Specialist", "Stretch Big", "3-and-D", "3PT Threat", "Athletic Finisher"],
-    "Ball Hawk": ["Sharpshooter", "3-Level Scorer", "3PT Threat", "Athletic Finisher", "High Flyer", "All Around"],
+    "Stretch Big": ["Inside-Out Scorer", "Point Forward", "High Flyer", "Rim Runner", "All Around", "Athletic Finisher", "Mid-Range Specialist", "Point Center"],
+    "3-Level Scorer": ["Defensive Specialist", "Perimeter Defender", "Ball Hawk", "2-Way Wing", "Playmaker", "Glass Cleaner"],
+    "High Flyer": ["2-Way Wing", "Defensive Specialist", "Sharpshooter", "Shot Creator", "Stretch Big"],
+    "Mid-Range Specialist": ["2-Way Wing", "Defensive Specialist", "Stretch Big", "3-and-D", "Spot-Up Shooter", "Athletic Finisher"],
+    "Ball Hawk": ["Sharpshooter", "3-Level Scorer", "Spot-Up Shooter", "Athletic Finisher", "High Flyer", "All Around"],
     "Spot-Up Shooter": ["Defensive Specialist", "Post Scorer", "Interior Defender", "Point Forward", "Slasher", "Athletic Finisher"],
-    "All Around": ["Defensive Specialist", "Interior Defender", "Glass Cleaner", "Perimeter Defender", "Rebounder", "Rim Protector"],
+    "All Around": ["Defensive Specialist", "Interior Defender", "Glass Cleaner", "Perimeter Defender", "Rim Protector"],
     "2-Way Wing": ["Point Forward", "Slasher", "Athletic Finisher", "High Flyer", "Mid-Range Specialist", "Post Scorer"],
-    "Crafty Guard": ["Sharpshooter", "Defensive Specialist", "2-Way Wing", "3PT Threat", "Perimeter Defender", "3-and-D"],
-    "Combo Guard": ["Shot Creator", "Sharpshooter", "Crafty Guard", "Defensive Specialist", "Athletic Finisher", "High Flyer", "Perimeter Defender", "Dimer"],
-    "Athletic Finisher": ["2-Way Wing", "Defensive Specialist", "Sharpshooter", "Shot Creator", "Combo Guard", "Stretch Big"],
-    "3PT Threat": ["Defensive Specialist", "Slasher", "Point Forward", "Post Scorer", "Athletic Finisher", "High Flyer"],
-    "Perimeter Defender": ["3-Level Scorer", "All Around", "Sharpshooter", "Shot Creator", "Slasher", "Combo Guard"],
-    "Inside-Out Scorer": ["Defensive Specialist", "Point Forward", "Glass Cleaner", "High Flyer", "Rebounder", "Slasher"],
-    "Interior Defender": ["All Around", "Rim Runner", "Spot-Up Shooter", "High Flyer", "3PT Threat", "Athletic Finisher"],
+    "Crafty Guard": ["Sharpshooter", "Defensive Specialist", "2-Way Wing", "Spot-Up Shooter", "Perimeter Defender", "3-and-D"],
+    "Athletic Finisher": ["2-Way Wing", "Defensive Specialist", "Sharpshooter", "Shot Creator", "Stretch Big"],
+    "Perimeter Defender": ["3-Level Scorer", "All Around", "Sharpshooter", "Shot Creator", "Slasher"],
+    "Inside-Out Scorer": ["Defensive Specialist", "Point Forward", "Glass Cleaner", "High Flyer", "Slasher"],
+    "Interior Defender": ["All Around", "Rim Runner", "Spot-Up Shooter", "High Flyer", "Athletic Finisher"],
     "Stretch Forward": ["Defensive Specialist", "Point Forward", "Interior Defender", "Slasher", "Athletic Finisher", "High Flyer"],
-    "Rebounder": ["All Around", "Post Scorer", "3-Level Scorer", "Point Forward", "High Flyer", "Inside-Out Scorer"],
-    "Dimer": ["All Around", "Sharpshooter", "Shot Creator", "3-Level Scorer", "Combo Guard", "Defensive Specialist"],
-    "Pesky Defender": ["All Around", "Sharpshooter", "Shot Creator", "3-Level Scorer", "Combo Guard", "Slasher"]
+    "Point Center": ["Stretch Big", "Rim Protector", "Glass Cleaner", "Interior Defender", "Athletic Finisher"]
   };
   var ADJ = {
     "Slasher": "Slashing", "Sharpshooter": "Sharpshooting", "Defensive Specialist": "Lockdown", "3-and-D": "3-and-D",
@@ -171,17 +165,24 @@
     "Ball Hawk": "Ball-Hawking", "Spot-Up Shooter": "Spot-Up", "All Around": "All Around",
     "2-Way Wing": "2-Way",
     "Crafty Guard": "Crafty",
-    "Combo Guard": "Combo",
     "Athletic Finisher": "Athletic",
-    "3PT Threat": "3PT",
     "Perimeter Defender": "Perimeter",
     "Inside-Out Scorer": "Inside-Out",
     "Interior Defender": "Interior",
     "Stretch Forward": "Stretch",
-    "Rebounder": "Rebounding",
-    "Dimer": "Diming",
-    "Pesky Defender": "Pesky"
+    "Point Center": "High-Post"
   };
+  // Archetypes merged away (same core skills as the survivor). Old names in saved minimums or custom players map over.
+  var ARCH_ALIAS = { "Combo Guard": "Shot Creator", "3PT Threat": "Spot-Up Shooter", "Rebounder": "Glass Cleaner",
+    "Dimer": "Playmaker", "Pesky Defender": "Ball Hawk" };
+  function normArch(a) { return a && ARCH_ALIAS[a] ? ARCH_ALIAS[a] : a; }
+  function normOpts(opts) {
+    var o = Object.assign({}, opts), mins = {};
+    Object.keys(opts.archMin || {}).forEach(function (a) { var k = normArch(a); mins[k] = Math.max(mins[k] || 0, opts.archMin[a] || 0); });
+    o.archMin = mins;
+    if (opts.custom) o.custom = opts.custom.map(function (c) { return Object.assign({}, c, { arch: normArch(c.arch) }); });
+    return o;
+  }
   var W_CORE = 3, W_SUPPORT = 2, W_WEAK = 0.7, W_OTHER = 1.2;
 
   var TENDENCY_KEYS = ["dunk", "floater", "hook", "post", "twoPoint", "threePoint", "pumpFake", "fades", "pass", "lob", "cross",
@@ -210,7 +211,7 @@
     function has() { for (var i = 0; i < arguments.length; i++) if (arcs.indexOf(arguments[i]) >= 0) return true; return false; }
     return {
       SPA: 10,
-      DIM: has("Playmaker", "Point Forward", "Shot Creator") ? 6 : (pos <= 2 ? 3 : 1),
+      DIM: has("Playmaker", "Point Forward", "Shot Creator", "Point Center") ? 6 : (pos <= 2 ? 3 : 1),
       CLA: has("Defensive Specialist", "3-and-D", "Rim Protector") ? 6 : 1.5,
       SOF: pos >= 5 ? 4 : 0.3,
       TEA: pos <= 2 ? 4 : (pos <= 4 ? 1 : 0),
@@ -811,6 +812,7 @@
 
   // Generate, validate, retry with the next seed if any rule breaks.
   function makeClass(opts, seed) {
+    opts = normOpts(opts);
     var bad = checkOpts(opts);
     if (bad.length) throw new Error(bad.join(" "));
     var errs = [];
