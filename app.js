@@ -195,9 +195,10 @@
     $("st-gear").textContent = ps.filter(function (x) { return x.meta.wearer; }).length;
     $("st-badge").textContent = ps.filter(function (x) { return x.player.skills.length; }).length;
     var pc = new Array(9).fill(0); ps.forEach(function (x) { pc[x.player.pos]++; });
+    var shown = [0, 1, 2, 3, 4, 5, 6, 7, 8].filter(function (i) { return pc[i] > 0 || i % 2 === 0; });  // main five, plus any odd position a preset uses
     var mx = Math.max.apply(null, pc);
-    $("st-pos").innerHTML = pc.map(function (n, i) { return '<div title="' + POS[i] + ": " + n + '" style="height:' + (n / mx * 100) + '%"></div>'; }).join("");
-    $("st-pos-k").textContent = pc.map(function (n, i) { return POS[i] + " " + n; }).join(" · ");
+    $("st-pos").innerHTML = shown.map(function (i) { return '<div title="' + POS[i] + ": " + pc[i] + '" style="height:' + (pc[i] / mx * 100) + '%"></div>'; }).join("");
+    $("st-pos-k").textContent = shown.map(function (i) { return POS[i] + " " + pc[i]; }).join(" · ");
     // display order: draft board order unless a column sort is picked (the downloaded file keeps board order)
     var rank = new Map(ps.map(function (x, i) { return [x, i + 1]; }));
     var view = ps.slice();
